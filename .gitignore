@@ -1,0 +1,65 @@
+```gitignore
+# --- Secrets ---
+.env
+.env.*
+!.env.example
+
+.streamlit/secrets.toml
+
+# --- Data (local datasets) ---
+data/
+
+# --- Python ---
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+*.egg
+dist/
+build/
+
+# --- Poetry ---
+poetry.toml
+
+# --- IDE ---
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Cache ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# --- YOLO ---
+runs/
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Databases ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Temporary files ---
+*.tmp
+*.bak
+structure.txt
+```
