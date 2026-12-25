@@ -3,3 +3,6 @@ primaryColor = "#1D6CE0"
 
 [theme.dark]
 primaryColor = "#1D6CE0"
+
+[server]
+enableXsrfProtection = false
