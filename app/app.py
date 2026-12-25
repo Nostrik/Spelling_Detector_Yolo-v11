@@ -7,7 +7,6 @@ import time
 # и при этом импортировать inference/ и utils/ как пакеты верхнего уровня.
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-
 from auth import user_login, user_logout
 from backend.model import load_model, predict_image
 from backend.processing import convert_image_for_yolo, convert_image_to_png
